@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Aryan Singh</h1>
 <h2 align="center"> 👋 I'm a Final year CSE student at IIITU</h2>
-<h3 align="center">A passionate machine learning enthusiast, Web developer & DSA Solver</h3>
+<h3 align="center">A passionate Software Developer Engineer & DSA Solver</h3>
 
 <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
 
